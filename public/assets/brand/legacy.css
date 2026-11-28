@@ -1,0 +1,4 @@
+:root { --terracotta:#B74716; --cream:#FFF1DC; --sage:#35461D; --brand-gold:#E7A03B; }
+.official-logo { display:block; width:210px; max-width:100%; height:auto; }
+.newsletter .letter-logo { width:165px; margin-bottom:10px; padding:4px 6px; background:#FFF1DC; border-radius:5px; }
+@media(max-width:800px) { .site-header .official-logo { width:155px; } }

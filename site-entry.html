@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Receitas da Vovó Joana</title>
+  <link rel="canonical" href="/edicao-ilustrada/">
+  <script>
+    (() => {
+      const anchors = {preparo:'destaques',newsletter:'carta',catalogo:'destaques'};
+      const hash = location.hash.slice(1);
+      const prefix = matchMedia('(max-width: 700px)').matches ? 'm' : 'd';
+      const mapped = anchors[hash];
+      const section = mapped === 'carta' ? 'dicas' : mapped;
+      location.replace('/edicao-ilustrada/' + location.search + (section ? '#' + prefix + '-' + section : ''));
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url=/edicao-ilustrada/"></noscript>
+</head>
+<body><main><a href="/edicao-ilustrada/">Abrir Receitas da Vovó Joana</a></main></body>
+</html>
