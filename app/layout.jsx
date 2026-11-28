@@ -10,6 +10,7 @@ export const metadata={
   metadataBase:new URL('https://receitas-da-vovo-joana.jose-fut200.chatgpt.site'),
   icons:{icon:base+'/assets/brand/favicon.svg',apple:base+'/assets/brand/icon-192.png'},
   manifest:base+'/manifest.webmanifest',
+  verification:{google:'uOCvSZna0fElYc1CYr1GPuV6_aCD3RDt8HGUIc8FwK0'},
   openGraph:{title:'Receitas da Vovó Joana',description:'Receitas caseiras de Minas e da mesa brasileira, com ingredientes, dicas e modo de preparo.',url:absolute('/'),locale:'pt_BR',images:[{url:base+'/assets/brand/compartilhamento.webp',width:1200,height:630,alt:'Receitas da Vovó Joana'}]}
 };
 export default function Layout({children}){
