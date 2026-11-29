@@ -37,6 +37,7 @@ const categoryCovers={
   'Bolos':'bolo-chocolate.jpg','Doces':'pudim.jpg','Pães':'pao-de-queijo.jpg'
 };
 function Frames({items,prefix,open,standalone}){
+  const stats=[['RECEITAS',catalogEntries.length],['CATEGORIAS',new Set(catalogEntries.map(entry=>entry[1])).size],['GERAÇÕES',3]];
   return <div className={'frames '+prefix}>
     {items.map(({id,title,index,spots})=>{
       const [width,height]=dimensions[prefix][index];
@@ -50,6 +51,10 @@ function Frames({items,prefix,open,standalone}){
         <img src={emptyImage} width={dimensions[prefix][index][0]} height={dimensions[prefix][index][1]}
           alt={title} loading={index===0?'eager':'lazy'} fetchPriority={index===0?'high':'auto'} decoding="async"/>
       </picture>
+      {!standalone&&id==='inicio'&&<div className={'live-stats '+prefix} aria-label="Resumo do site">
+        {stats.map(([label,value])=><div key={label}><span>{label}</span><strong>{value}</strong></div>)}
+        {prefix==='m'&&<div><span>DICAS</span><strong>+30</strong></div>}
+      </div>}
       {visibleSpots.map(({label,action,href,box:[x,y,w,h]})=>{
         const props={className:'hotspot','aria-label':label,style:{left:x+'%',top:y+'%',width:w+'%',height:h+'%'}};
         return href?<a key={label} {...props} href={href.startsWith('@')?basePath+href.slice(1):href}/>:<button key={label} {...props} type="button" onClick={()=>open(action,label)}/>;
@@ -225,3 +230,4 @@ export default function Page({standalone=false}){
     </dialog>
   </main>;
 }
+
