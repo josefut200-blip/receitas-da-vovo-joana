@@ -5,5 +5,5 @@ export const absolute=path=>new URL(local(path),origin).href;
 export function metadataFor(title,description,path,photo){
   const pageTitle=title+' | Receitas da Vovó Joana';
   return {title:pageTitle,description,alternates:{canonical:absolute(path)},
-    openGraph:{title:pageTitle,description,url:absolute(path),locale:'pt_BR',type:'website',images:[{url:absolute(photo||'/assets/brand/compartilhamento.webp')}]}}};
+    openGraph:{title:pageTitle,description,url:absolute(path),locale:'pt_BR',type:'website',images:[{url:absolute(photo||'/assets/brand/compartilhamento.webp')}]}}; 
 }
