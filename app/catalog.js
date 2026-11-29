@@ -5,6 +5,16 @@ export const catalogEntries = [
   ['Canja de Galinha','Sopas & Caldos','A colherada que cuida da gente.','canja.jpg','1h 10min','Fácil','canja-de-galinha'],
   ['Coxinha de Frango com Catupiry','Salgados','Massa macia, recheio cremoso e crocância de festa.','coxinha.jpg','2h','Média','coxinha-de-frango'],
   ['Cuca de Banana com Farofa Doce','Bolos','Banana madura, farofa dourada e café passado na hora.','cuca.jpg','1h 10min','Fácil','cuca-de-banana'],
+  ['Bolo de Cenoura com Chocolate','Bolos','Massa de cenoura macia com cobertura brilhante de chocolate.','bolo-cenoura-chocolate.webp','1h','Fácil','bolo-de-cenoura-com-chocolate'],
+  ['Bolo de Laranja Fofinho','Bolos','Bolo leve, perfumado e cheio de sabor de laranja.','bolo-laranja-fofinho.webp','50 min','Fácil','bolo-de-laranja-fofinho'],
+  ['Bolo de Coco Gelado','Bolos','Quadradinhos úmidos de coco para servir bem geladinhos.','bolo-coco-gelado.webp','50 min','Fácil','bolo-de-coco-gelado'],
+  ['Bolo de Milho Cremoso','Bolos','Cremoso no centro e douradinho por fora, como o da roça.','bolo-milho-cremoso.webp','55 min','Fácil','bolo-de-milho-cremoso'],
+  ['Bolo de Banana com Canela','Bolos','Banana madura, açúcar dourado e perfume de canela.','bolo-banana-canela.webp','1h','Fácil','bolo-de-banana-com-canela'],
+  ['Bolo de Limão com Glacê','Bolos','Massa fofinha com glacê cítrico e delicado.','bolo-limao-glace.webp','45 min','Fácil','bolo-de-limao-com-glace'],
+  ['Bolo de Maçã com Canela','Bolos','Maçãs macias e uma casquinha perfumada de canela.','bolo-maca-canela.webp','1h 10min','Fácil','bolo-de-maca-com-canela'],
+  ['Bolo de Aipim Cremoso','Bolos','Bolo denso, úmido e dourado com sabor de mandioca.','bolo-aipim-cremoso.webp','1h 15min','Fácil','bolo-de-aipim-cremoso'],
+  ['Bolo de Tapioca sem Forno','Bolos','Tapioca macia com coco, feita para descansar na geladeira.','bolo-tapioca-sem-forno.webp','4h','Fácil','bolo-de-tapioca-sem-forno'],
+  ['Bolo Prestígio','Bolos','Chocolate intenso, recheio de coco e cobertura cremosa.','bolo-prestigio.webp','1h 10min','Média','bolo-prestigio'],
   ['Feijoada de Sábado','Pratos de Panela','A panela que reúne todo mundo à mesa.','feijoada.jpg','4h','Trabalhosa','feijoada-de-sabado'],
   ['Feijão Preto Temperado','Pratos de Panela','Feijão encorpado com tempero de casa.','feijao.jpg','1h 30min','Fácil','feijao-preto-temperado'],
   ['Galinhada Caipira','Pratos de Panela','Arroz soltinho, frango dourado e cheiro-verde.','galinhada.jpg','1h 15min','Média','galinhada-caipira'],
@@ -35,6 +45,46 @@ export const preparation = {
   'cuca-de-banana': [
     'Misture 2 ovos, 1 xícara de açúcar, meia xícara de leite e 3 colheres de sopa de manteiga. Junte 2 xícaras de farinha e 1 colher de sopa de fermento.',
     'Espalhe na forma, cubra com 4 bananas fatiadas e uma farofa de meia xícara de farinha, meia de açúcar e 3 colheres de manteiga. Asse a 180 °C até dourar.'
+  ],
+  'bolo-de-cenoura-com-chocolate': [
+    'Bata no liquidificador as cenouras, os ovos e o óleo. Passe para uma tigela e misture o açúcar, a farinha e o fermento, sem bater demais.',
+    'Asse em forma untada a 180 °C por cerca de 40 minutos. Para a cobertura, leve chocolate, manteiga, açúcar e leite ao fogo até engrossar levemente e espalhe sobre o bolo morno.'
+  ],
+  'bolo-de-laranja-fofinho': [
+    'Bata os ovos, o suco de laranja, as raspas, o óleo e o açúcar. Misture a farinha e, por último, o fermento.',
+    'Coloque em forma untada e asse a 180 °C por 35 a 40 minutos, até dourar e o palito sair limpo.'
+  ],
+  'bolo-de-coco-gelado': [
+    'Bata ovos, açúcar, manteiga e leite. Incorpore a farinha e o fermento e asse em forma untada a 180 °C até dourar.',
+    'Misture leite de coco e leite condensado. Fure o bolo ainda morno, regue com a calda, cubra com coco ralado e leve à geladeira por pelo menos 3 horas antes de cortar.'
+  ],
+  'bolo-de-milho-cremoso': [
+    'Bata o milho, os ovos, o leite, o óleo e o açúcar até ficar liso. Junte o fubá, o coco e o fermento, pulsando apenas para misturar.',
+    'Despeje em forma untada e asse a 180 °C por 45 a 55 minutos, até firmar nas bordas e dourar por cima. Espere amornar para cortar.'
+  ],
+  'bolo-de-banana-com-canela': [
+    'Amasse 2 bananas e misture com os ovos, o óleo e o açúcar. Acrescente a farinha, a canela e o fermento.',
+    'Coloque em forma untada, cubra com as bananas restantes fatiadas e polvilhe açúcar com canela. Asse a 180 °C por cerca de 40 minutos.'
+  ],
+  'bolo-de-limao-com-glace': [
+    'Misture ovos, óleo, açúcar, leite, raspas e suco de limão. Incorpore a farinha e o fermento até obter uma massa uniforme.',
+    'Asse em forma untada a 180 °C por 35 minutos. Depois de frio, misture o açúcar de confeiteiro com suco de limão e espalhe o glacê por cima.'
+  ],
+  'bolo-de-maca-com-canela': [
+    'Descasque as maçãs, reserve as cascas e pique a polpa. Bata as cascas com ovos, óleo e açúcar. Misture farinha, canela, maçãs picadas e fermento.',
+    'Coloque em forma untada, finalize com açúcar e canela e asse a 180 °C por 40 a 50 minutos.'
+  ],
+  'bolo-de-aipim-cremoso': [
+    'Misture o aipim ralado, ovos, açúcar, leite de coco, coco, manteiga e sal. A massa fica úmida e não leva farinha nem fermento.',
+    'Asse em forma untada a 180 °C por 50 a 60 minutos, até firmar e dourar bem. Espere esfriar antes de desenformar.'
+  ],
+  'bolo-de-tapioca-sem-forno': [
+    'Misture a tapioca, o açúcar e o leite quente. Deixe hidratar por 20 minutos, mexendo algumas vezes.',
+    'Junte leite condensado, leite de coco e coco ralado. Coloque em forma untada e leve à geladeira por pelo menos 4 horas. Desenforme gelado.'
+  ],
+  'bolo-prestigio': [
+    'Bata ovos, açúcar, óleo e leite. Misture farinha, chocolate e fermento. Asse em forma untada a 180 °C por cerca de 35 minutos.',
+    'Cozinhe o leite condensado com coco e manteiga até formar um creme. Corte o bolo frio ao meio, recheie e cubra com ganache feita de chocolate derretido e creme de leite.'
   ],
   'feijao-preto-temperado': [
     'Deixe 2 xícaras de feijão preto de molho, descarte a água e cozinhe com água nova e louro até ficar macio.',
