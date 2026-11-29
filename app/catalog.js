@@ -3,7 +3,7 @@ export const catalogEntries = [
   ['Bolo de Fubá da Tarde','Bolos','Aquele bolo amarelinho que perfuma a cozinha inteira.','bolo-de-fuba.jpg','55 min','Fácil','bolo-de-fuba-cremoso'],
   ['Brigadeiro de Panela','Doces','Cremoso, simples e impossível comer só um pedaço.','brigadeiro.jpg','20 min','Fácil','brigadeiro-de-panela'],
   ['Canja de Galinha','Sopas & Caldos','A colherada que cuida da gente.','canja.jpg','1h 10min','Fácil','canja-de-galinha'],
-  ['Coxinha de Frango com Catupiry','Salgados','Massa macia, recheio cremoso e crocância de festa.','coxinha.jpg','2h','Média','coxinha-de-frango'],
+  ['Coxinha de Frango com Catupiry','Salgados','Massa macia, recheio cremoso e crocância de festa.','coxinha-catupiry.jpg','2h','Média','coxinha-de-frango'],
   ['Cuca de Banana com Farofa Doce','Bolos','Banana madura, farofa dourada e café passado na hora.','cuca.jpg','1h 10min','Fácil','cuca-de-banana'],
   ['Bolo de Cenoura com Chocolate','Bolos','Massa de cenoura macia com cobertura brilhante de chocolate.','bolo-cenoura-chocolate.webp','1h','Fácil','bolo-de-cenoura-com-chocolate'],
   ['Bolo de Laranja Fofinho','Bolos','Bolo leve, perfumado e cheio de sabor de laranja.','bolo-laranja-fofinho.webp','50 min','Fácil','bolo-de-laranja-fofinho'],
@@ -127,3 +127,4 @@ export const preparation = {
     'Com a massa morna, recheie e modele. Passe em ovo batido e farinha de rosca. Frite em pequenas porções até dourar.'
   ]
 };
+
