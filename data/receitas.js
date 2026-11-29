@@ -9,7 +9,7 @@ export const categorias = [
   {slug:'doces',titulo:'Doces',introducao:'Sobremesas de família, da calda do pudim ao ponto do brigadeiro.'},
   {slug:'paes',titulo:'Pães',introducao:'Pães caseiros e pão de queijo para servir quentinhos.'}
 ];
-const minutes=[60,55,20,70,120,70,240,90,75,60,90,150,50,45];
+const minutes=[60,55,20,70,120,70,60,50,50,55,60,45,70,75,240,70,240,90,75,60,90,150,50,45];
 const image=(name)=>'/pratos/'+name.replace(/\.jpg$/,'.webp');
 export const receitas=catalogEntries.map(([titulo,categoria,subtituloAfetivo,foto,tempoTotalLegivel,dificuldade,slug],index)=>({
   slug,titulo,categoria,subtituloAfetivo,tempoTotalLegivel,dificuldade,
