@@ -44,3 +44,8 @@
   .seo-cards a div { padding:10px; }
   .seo-header nav,.seo-footer nav { column-gap:12px; font-size:15px; }
 }
+
+.natal-callout { margin:22px 0 24px; padding:clamp(18px,4vw,28px); border:1px solid #c58e70; border-left:6px solid #465620; border-radius:18px; background:linear-gradient(120deg,#fff6e7,#f5dfc8); box-shadow:0 6px 18px #70321712; }
+.natal-callout .seo-label { margin:0 0 6px; text-transform:uppercase; letter-spacing:.08em; }
+.natal-callout h2 { margin:0 0 8px; }
+.natal-callout .seo-button { display:inline-flex; align-items:center; justify-content:center; margin-top:4px; text-decoration:none; }

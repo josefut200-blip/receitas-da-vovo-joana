@@ -7,10 +7,11 @@ export const categorias = [
   {slug:'sopas-caldos',titulo:'Sopas & Caldos',introducao:'Canja e sopa de legumes para dias frios e refeições simples.'},
   {slug:'bolos',titulo:'Bolos',introducao:'Bolos caseiros de chocolate, fubá e banana para acompanhar o café.'},
   {slug:'doces',titulo:'Doces',introducao:'Sobremesas de família, da calda do pudim ao ponto do brigadeiro.'},
-  {slug:'paes',titulo:'Pães',introducao:'Pães caseiros e pão de queijo para servir quentinhos.'}
+  {slug:'paes',titulo:'Pães',introducao:'Pães caseiros e pão de queijo para servir quentinhos.'},
+  {slug:'natal',titulo:'Natal',introducao:'Pratos de ceia, acompanhamentos e sobremesas de dezembro, com opções práticas para o verão.'}
 ];
-const minutes=[60,55,20,70,120,70,60,50,50,55,60,45,70,75,240,70,240,90,75,60,90,150,50,45];
-const image=(name)=>'/pratos/'+name.replace(/\.jpg$/,'.webp');
+const minutes=[60,55,20,70,120,70,60,50,50,55,60,45,70,75,240,70,240,90,75,60,90,150,50,45,270,720,150,55,90,40,25,60,25,90,50,40,35,275,280,195,220,80,90,150];
+const image=(name)=>/^https?:\/\//i.test(name)?name:'/pratos/'+name.replace(/\.jpg$/i,'.webp');
 export const receitas=catalogEntries.map(([titulo,categoria,subtituloAfetivo,foto,tempoTotalLegivel,dificuldade,slug],index)=>({
   slug,titulo,categoria,subtituloAfetivo,tempoTotalLegivel,dificuldade,
   tempoTotalISO:'PT'+minutes[index]+'M',tempoPreparoISO:null,tempoCozimentoISO:null,
