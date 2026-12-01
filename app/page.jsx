@@ -34,7 +34,8 @@ const messages={
 const normalize=text=>text.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
 const categoryCovers={
   'Pratos de Panela':'feijoada.jpg','Salgados':'coxinha.jpg','Sopas & Caldos':'canja.jpg',
-  'Bolos':'bolo-chocolate.jpg','Doces':'pudim.jpg','Pães':'pao-de-queijo.jpg'
+  'Bolos':'bolo-chocolate.jpg','Doces':'pudim.jpg','Pães':'pao-de-queijo.jpg',
+  'Natal':catalogEntries.find(entry=>entry[1]==='Natal')?.[3]
 };
 function Frames({items,prefix,open,standalone}){
   const stats=[['RECEITAS',catalogEntries.length],['CATEGORIAS',new Set(catalogEntries.map(entry=>entry[1])).size],['GERAÇÕES',3]];
