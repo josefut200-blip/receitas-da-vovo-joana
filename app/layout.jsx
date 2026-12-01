@@ -1,6 +1,7 @@
 import './style.css';
 import './editorial.css';
-import {Analytics} from '@vercel/analytics/react';
+import './analytics-consent.css';
+import {AnalyticsConsent} from './analytics-consent';
 import {absolute} from './seo';
 const base=process.env.NEXT_PUBLIC_JOANA_BASE_PATH||'';
 export const metadata={
@@ -14,5 +15,5 @@ export const metadata={
   openGraph:{title:'Receitas da Vovó Joana',description:'Receitas caseiras de Minas e da mesa brasileira, com ingredientes, dicas e modo de preparo.',url:absolute('/'),locale:'pt_BR',images:[{url:base+'/assets/brand/compartilhamento.webp',width:1200,height:630,alt:'Receitas da Vovó Joana'}]}
 };
 export default function Layout({children}){
-  return <html lang="pt-BR"><body>{children}<Analytics /></body></html>;
+  return <html lang="pt-BR"><body>{children}<AnalyticsConsent /></body></html>;
 }
