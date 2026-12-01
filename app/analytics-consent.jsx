@@ -73,7 +73,7 @@ export function AnalyticsConsent(){
   return <section className="analytics-consent" aria-label="Preferências de medição">
     <div>
       <h2>Podemos medir as visitas?</h2>
-      <p>O Google Analytics ajuda a entender quais páginas são mais acessadas. A medição só começa se você aceitar; se recusar, o código do Analytics não será carregado.</p>
+      <p>O Google Analytics ajuda a entender quais páginas são mais acessadas. A medição só começa se você aceitar. Você pode mudar essa escolha na página de privacidade.</p>
     </div>
     <div className="analytics-consent__actions">
       <button type="button" className="analytics-consent__accept" onClick={() => saveChoice('accepted')}>Aceitar medição</button>
